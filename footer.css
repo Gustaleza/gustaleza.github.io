@@ -1,0 +1,42 @@
+.footer {
+  background: #1a182a;
+}
+
+.footer-texto {
+  font-size: 1.5rem;
+  line-height: 1.33;
+  color: #f0f0f0;
+}
+
+.footer-texto strong {
+  color: #ff9966;
+}
+
+.footer-contato li {
+  font-weight: bold;
+  font-size: 2rem;
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+.footer-contato li a {
+  color: #fff;
+}
+
+.footer-copy {
+  grid-column: 1/-1;
+  font-size: 1.125rem;
+  color: #9f9f9f;
+}
+
+@media (max-width: 50rem) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-contato li {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,113 @@
+.experiencia .subtitulo {
+  color: #e0e0e0;
+}
+
+.experiencia-texto {
+  font-size: 1.5rem;
+  line-height: 1.33;
+  max-width: 60ch;
+  margin-bottom: 4rem;
+  color: #9f9f9f;
+  font-family: "ABeeZee", sans-serif;
+}
+
+.experiencia-texto strong {
+  color: #25223b;
+}
+
+.empregos {
+  max-height: 31.25rem;
+  overflow: scroll;
+  scrollbar-width: none;
+  padding: 0 0.5rem;
+}
+
+.empresa {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 1.25rem;
+  background: #f0f0f0;
+  margin-bottom: 1.25rem;
+  border-radius: 0.5rem;
+  position: relative;
+  gap: 0.5rem 1rem;
+}
+
+.empresa::before {
+  content: "";
+  display: block;
+  width: 0.35rem;
+  height: 1.25rem;
+  background: linear-gradient(#f85c3a, #ff9966);
+  position: absolute;
+  top: 1.25rem;
+  left: -0.25rem;
+  border-radius: 0.25rem;
+}
+
+.empresa-titulo {
+  font-size: 1.15rem;
+  line-height: 1.1;
+  color: #25223b;
+}
+
+.empresa-ano {
+  font-size: 0.75rem;
+}
+
+.empresa-texto {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #3d3d3d;
+  grid-column: 1;
+  max-width: 40ch;
+}
+
+.empresa-habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-content: start;
+}
+
+.empresa-habilidades li {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  border-radius: 0.25rem;
+  background: #f6f6f6;
+  padding: 0.25rem 0.5rem;
+}
+
+@media (max-width: 50rem) {
+  .experiencia {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .experiencia .subtitulo {
+    color: #25223b;
+    font-size: 2rem;
+  }
+
+  .experiencia-texto {
+    font-size: 1.25rem;
+  }
+
+  .empresa {
+    justify-items: stretch;
+  }
+
+  .empresa-texto {
+    max-width: initial;
+  }
+}
+
+@media (max-width: 25rem) {
+  .empresa {
+    grid-template-columns: 1fr;
+  }
+
+  .empresa-texto {
+    display: none;
+  }
+}
